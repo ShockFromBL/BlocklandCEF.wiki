@@ -1,5 +1,8 @@
 # First-Time Installation
 
+**Important: Remove `CEFHook.dll` from your `Blockland/modules` folder if you have installed BL-Browser.  
+BL-Browser is no longer maintained as the framework it is built on is also no longer maintained (Awesomium).**
+
 1. Go to the [Releases](https://github.com/paperworx/BlocklandCEF/releases) page of this repository.
 2. Download the `BlocklandCEF.zip` which has **Latest Release** noted on the left side of it.
 3. Ensure Blockland is not running at this point.
